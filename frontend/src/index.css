@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer components{
+  .input
+  {
+    @apply m-2 border-2 border-black rounded-md 
+  }
+  .label{
+    @apply ml-2 font-sans
+  }
+
+}
